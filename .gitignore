@@ -1,0 +1,40 @@
+# Private Documentation & Notes (Not Pushed to GitHub)
+private_docs/
+
+# Checkpoints & Large Model Weights
+*.pth
+*.pt
+checkpoints/
+sam_vit_b_01ec64.pth
+
+# Raw Datasets, Annotations & Generated Masks (Too Large for Git)
+images/
+bone_masks/
+fracture_masks/
+multiclass_masks/
+Processed_MultiClass/
+Annotations/
+dataset.csv
+
+# Bulk Evaluation Outputs (Curated samples live in samples/ and figures/)
+results/
+
+# PDFs & Archives
+*.pdf
+*.zip
+*.tar.gz
+
+# Python, Jupyter & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
