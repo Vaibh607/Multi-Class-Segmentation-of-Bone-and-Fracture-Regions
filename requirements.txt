@@ -7,3 +7,4 @@ scipy>=1.14.0
 matplotlib>=3.9.0
 tqdm>=4.66.0
 flexray>=1.0.2
+gradio>=4.0.0
